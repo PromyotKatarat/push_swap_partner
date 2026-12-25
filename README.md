@@ -159,7 +159,7 @@ Additional checks (all passed):
 - **Memory & crashes (`valgrind`):** `0 B` leaked, `0` memory errors, no crashes across both `push_swap` (5/5) and `checker` (3/3).
 - **Bonus `checker`:** all error management, `KO`, `OK`, and `valgrind` tests passed.
 
-*(Subject VI.6 thresholds: `100` → `< 2000` pass, `< 1500` good, `< 700`
+*(Subject V1.2 thresholds: `100` → `< 2000` pass, `< 1500` good, `< 700`
 excellent; `500` → `< 12000` pass, `< 8000` good, `< 5500` excellent.)*
 
 ## Files
